@@ -95,6 +95,13 @@ nav {
     width: auto;
     height: auto;
     vertical-align: middle;
+    transition: transform .2s ease-out;
+  }
+
+  // Nav logo grows slightly on hover/focus, matching .social-icon cue
+  .logo a:hover img,
+  .logo a:focus-visible img {
+    transform: scale(1.08);
   }
 
   .logo,
